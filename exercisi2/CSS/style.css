@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+
+}
+
+.logo {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 300px;
+    /* height: auto; */
+    padding-top: 20px;
+
+}
+
+main {
+    /* border: 2px solid green; */
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+
+}
+
+h1,
+h2 {
+    color: red;
+    padding-left: 40px;
+    margin-bottom: 50px;
+    
+
+}
+
+h2 {
+    padding-top: 40px;
+    padding-bottom: 20px;
+
+
+}
+h3{
+    margin-top: 50px;
+}
+
+.tabla1 {
+    background-color: lightgray;
+
+}
+
+.col1 {
+    width: 150px;
+
+}
+
+.col2 {
+    width: 290px;
+    font-weight: bolder;
+}
+
+.fila {
+    height: 50px;
+
+}
+
+.tabla2{
+background-color: lightgray;
+margin-bottom: 50px;
+
+}
+.col3,.col4{
+width: 290px;
+}
+.fila2{
+height: 50px;
+
+}
+.fila5{
+    background-color: white;
+}
+.hr{
+    margin-top: 100px;
+}
+.QR{
+    margin-top: 40px;
+    float: left;
+}
+.TEX{
+    padding-right: 100px;
+    padding-left: 30px;
+    padding-top: 40px;
+    color: red;
+    font-size: 20px;
+}
+.TEX2{
+ padding-left: 100px;
+ padding-top: 39px;
+ color: red;
+font-size: 20px;
+
+}
+.TEX3{
+    padding-top: 40px;
+    padding-left: 40px;
+}
+.TEX4{
+    padding-top: 40px;
+    padding-left: 100px;
+}
+span{
+display: block;
+
+}
+.linia2{
+    margin-top: 100px;
+    
+    
+}
+.total{
+    margin-top: 100px;
+    margin-left: 65%;
+    
+}
+.TEX5{
+    color: red;
+    font-size: 20px;
+    padding-right: 40px;
+    padding-top: 20px;
+}
+.TEX6{
+    padding-top:25px ;
+}
